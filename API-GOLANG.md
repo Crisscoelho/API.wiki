@@ -16,6 +16,9 @@ Desenvolvimento de uma API bancária em linguagem Golang com banco de dados Post
 **# Setup**
 
 * Clonar o repositório git clone:https://github.com/Crisscoelho/API.git
+
+<img src="/assets/img/arquivo.gif">
+
 * Instalar a imagem do docker com o seguinte comando: docker run --name postgres -p 5432:5432 -e POSTGRES_PASSWORD=postgres -d postgres
 * Rodas as migrates com o seguinte comando: migrate -path db/migration -database "postgresql://postgres:postgres@localhost:5432/postgres?sslmode=disable" -verbose up
 * Executar o comando: docker start postgres
@@ -24,4 +27,6 @@ Desenvolvimento de uma API bancária em linguagem Golang com banco de dados Post
 **# Banco de dados postgres**
 
 Banco de dados postgre(https://dbdiagram.io/d/6541641c7d8bbd64653a4ba2
+
+
 

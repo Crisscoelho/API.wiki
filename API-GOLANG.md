@@ -29,4 +29,9 @@ Desenvolvimento de uma API bancária em linguagem Golang com banco de dados Post
 Banco de dados postgre(https://dbdiagram.io/d/6541641c7d8bbd64653a4ba2
 
 
+# Busca todos os bancos
+
+<imagens src=/assets/imagens.png/Get banks.png">
+
+
 
